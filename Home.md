@@ -151,6 +151,30 @@ Not sure if I should go the "mechanical" / "magical" route, or if they should be
 [Demon, just cool](https://photos.google.com/photo/AF1QipNCR54QIoWB9vRhBviA2VPHOIz5BB5i2Pt1O2Ze)  
 [Angle, later in the story after they adapt technology](http://vignette2.wikia.nocookie.net/darksiders/images/5/59/Urielmid.jpg/revision/latest?cb=20120115105918)  
 [Angel, early history, casual attire](https://photos.google.com/photo/AF1QipNStHNbXShrth-i8k96r0J3-IM8M1GLPzyMSj2G)  
+[Human, nord, amazon](https://www.artstation.com/artwork/lrm5o)  
+[Human, nord, shield maiden](https://www.artstation.com/artwork/4aKKW)  
+[Human, nord, valkyre novice](https://www.artstation.com/artwork/ZPm18)  
+[Human, latter in the story, technology](https://www.artstation.com/artwork/ZPJkN)  
+[Orc, southerner, beast maste](https://www.artstation.com/artwork/9BdKL)  
+[Angel, early, sage](https://www.artstation.com/artwork/K16vB)  
+[Demon, noble](https://www.artstation.com/artwork/ZlJe1)  
+[Demon, high birth, warrior](https://www.artstation.com/artwork/VLrO8)  
+[Demon, noble](https://www.artstation.com/artwork/mOz5E)  
+[Elf, High / Imperial. Warrior](https://www.artstation.com/artwork/4aGoL)  
+[Elf, High / Imperial. Warriro](https://www.artstation.com/artwork/ay3Zk)  
+[Elf, High / Imperial. Warriro](https://www.artstation.com/artwork/O3ld6)  
+[Human, very late, technology](https://www.artstation.com/artwork/ZEO0)  
+[Troll? South, hunter](https://www.artstation.com/artwork/JwwKa)  
+[Demon Lord, nobility, Death God](https://www.artstation.com/artwork/Ezl4v)  
+[Demon, nobility, chaos, life out of nothingness](https://www.artstation.com/artwork/gwGmK)  
+[Elf, Night, Nobility](https://www.artstation.com/artwork/DY95y)  
+[Demon, Vampire Queen](http://wow.gamona.de/wp-content/gallery/wotlk-ptr-3-3-0/icc_boss_queen_lanathel_01.jpg)  
+[Human, Valkyr](http://rule34-data-002.paheal.net/_images/cf45addcb7948d821c5f237f75cd331d/806115%20-%20Ragora%20World_of_Warcraft%20val%27kyr.png)  
+
+
+
+
+
 
 Demon Queen:
 * [1](http://images.akamai.steamusercontent.com/ugc/595872435548203421/1BA201F095B8387CEC4AE462706F214BB54CD6D1/?interpolation=lanczos-none&output-format=jpeg&output-quality=95&fit=inside%7C1024:640&composite-to=*,*%7C1024:640&background-color=black)
