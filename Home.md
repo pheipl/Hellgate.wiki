@@ -57,6 +57,10 @@ I don't know how to present such a wast world over many thousands of years witho
 
 # Races
 
+## Thoughts I'm still toying with
+
+Asura, Warframes, Ardent Mages.
+
 ## Quick ideas!
 
 ### Orcs
