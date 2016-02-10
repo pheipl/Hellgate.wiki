@@ -107,7 +107,52 @@ Not sure if I should go the "mechanical" / "magical" route, or if they should be
 
 ###### Cultures
 
+* Surface dwellers
+
+  Still stay close to mountains, still very good miners, but generally speaking, they live their lives on the surface.
+
+* Mountain dwellers
+
+  Still living as the dwarves of old, almost exclusively underground. Best miners, mithril, stuff. 
+
+* Endless
+
+  Dwarves of old, made an underground empire that spaned the entire world, including trenches beneath the ocean, connecting continets, using long lost magic and technology. Long dead, their empire crumbled and filled with immense threats.
 
 
+### Elves
 
-Inspiration:
+* High elves (modified blood elves)
+
+* Sylvan elves (combination of high elves and forest elves from Tolkien) 
+
+* Jungle elves
+
+* Night elves
+
+* Dwarf elfs (not dwarves but underground dwelling, pale)
+
+
+# Inspiration:
+
+[Human Mages](https://photos.google.com/photo/AF1QipMlRjTV8ilr9rea5uEYTrV9IILG2BQD19gSBy_r) Heavily armored compared to msot other mages.   
+[Human mage, rebel](https://photos.google.com/photo/AF1QipPbhgY2oD7J_hXDr-oAS-zwTagD093La64YNY3d)  
+[Human mage queen](https://photos.google.com/photo/AF1QipNGDgFKqbuFP6HSh71AZZfn4iDIifNGvC8I1J1A)  
+[Demon Spider](https://photos.google.com/photo/AF1QipMPvOrjdXXS_cVvivpFcsJNSqe6o_hi2c-KoBdf)  
+[Nord Trader](https://photos.google.com/photo/AF1QipMeFfWq8dGuoQ4qlUraMTBD7orZptQccNNYfbqY)  
+[More Nord](https://photos.google.com/photo/AF1QipN4sPlpAoN6kgghAPeWqYHAWcA7bGSUaXv86lrJ)   
+[Sylvan Ranger](https://photos.google.com/photo/AF1QipN7dZ7ZAJlCa881Dlc0RoP_G0lMxbrNdiTt8vVR)   
+[Worgen](https://photos.google.com/photo/AF1QipMIBAtml1qTnO-c21JXbJZ5X7KrihUrDxQUQ8QU)  
+[Demon, seductress](https://photos.google.com/photo/AF1QipM4NPRA5fTWj0nN6AxsNzL66j0VOKHKp_PC3uwN)  
+[Demon, mistress](https://photos.google.com/photo/AF1QipOtG0I4HaZbskF-k8qvHKlqyMDwtLFe9OcRdFV5)  
+[Demon, mistress 2](https://photos.google.com/photo/AF1QipMRMrASPEjSLbOJcwlN8AJ99dfPMKvkD4qdjQYz)  
+[Demon, dragon](http://www.autodestruct.com/images/ds_abaddon7.jpg)  
+[Demon, noble](https://photos.google.com/photo/AF1QipPq02XJOV_8NJvsjwc0eQ1KkZ7TjtWq23dO3yK4)  
+[Demon, just cool](https://photos.google.com/photo/AF1QipNCR54QIoWB9vRhBviA2VPHOIz5BB5i2Pt1O2Ze)  
+[Angle, later in the story after they adapt technology](http://vignette2.wikia.nocookie.net/darksiders/images/5/59/Urielmid.jpg/revision/latest?cb=20120115105918)  
+[Angel, early history, casual attire](https://photos.google.com/photo/AF1QipNStHNbXShrth-i8k96r0J3-IM8M1GLPzyMSj2G)  
+
+Demon Queen:
+* [1](http://images.akamai.steamusercontent.com/ugc/595872435548203421/1BA201F095B8387CEC4AE462706F214BB54CD6D1/?interpolation=lanczos-none&output-format=jpeg&output-quality=95&fit=inside%7C1024:640&composite-to=*,*%7C1024:640&background-color=black)
+* [2](http://img07.deviantart.net/8966/i/2013/025/4/e/darksiders_lilith_by_irlwizard-d5sn5l6.png)
+* [3](http://art.ngfiles.com/images/254000/254295_paxil_lilith.png)
